@@ -1,1 +1,1133 @@
-[]
+[
+  {
+    "title": "Agri-MRAG: Parameter-Enhanced Multimodal Retrieval-Augmented Generation for Agricultural Visual Question Answering",
+    "paper_url": "https://arxiv.org/abs/2611.18771",
+    "published": "2026-11-12",
+    "authors": [
+      "Fuyong Liu",
+      "Xiantao Lei",
+      "Xining Zhang"
+    ],
+    "abstract": "Multimodal Retrieval-Augmented Generation (MRAG) has shown promise for Agricultural Visual Question Answering (Agri-VQA), but existing methods still face challenges in retrieving relevant knowledge while avoiding redundancy and in integrating retrieved evidence beyond simple prompt concatenation. To address these issues, we propose Agri-MRAG, a multimodal retrieval-augmented framework for agricultural VQA. Specifically, we first introduce a semantic-consistency-guided clustering mechanism that combines multimodal clustering and weighted relevance scoring to select high-confidence knowledge subsets and adaptively determine the retrieval size $k$. We then design a parameterized knowledge injection strategy, where retrieved agricultural knowledge is encoded into LoRA adapters and merged into the feed-forward network (FFN) layers of the MLLM, allowing external knowledge to influence generation through parameter-level adaptation. In addition, a perplexity-guided (PPL-guided) routing mechanism is employed to switch between implicit parametric reasoning and explicit retrieval-assisted generation according to model uncertainty, balancing inference efficiency and answer reliability. For evaluation, we use PlantVillageVQA as a broad agricultural benchmark and construct PlantVQA, a region-specific forestry and fruit crop VQA dataset containing 7,514 images and 15,028 expert-verified question-answer pairs. Experiments show that Agri-MRAG achieves ROUGE-L scores of 41.21 and 46.58 on the two datasets, outperforming mRAG by 11.70 and 4.51 points, and VisRAG by 8.80 and 3.39 points, respectively.",
+    "venue": "Applied Sciences",
+    "doi": "10.3390/app162311604",
+    "arxiv_id": "2611.18771",
+    "sources": [
+      "Crossref",
+      "arXiv"
+    ],
+    "score": 11,
+    "reasons": [
+      "strong phrase: multimodal retrieval-augmented",
+      "large multimodal model",
+      "retrieval",
+      "multiple modalities",
+      "RAG",
+      "evidence grounding"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "Self-Reflective VLM with Multimodal Retrieval-Augmented Generation for Long-Context Construction Regulatory Document Comprehension",
+    "paper_url": "https://doi.org/10.1061/jmenea.meeng-7498",
+    "published": "2026-11-01",
+    "authors": [
+      "Shuyi Wang",
+      "Yuguang Fu",
+      "Jinwoo Kim"
+    ],
+    "abstract": "Abstract A deep comprehension of construction regulatory documents is essential for successful construction engineering and management. Although vision–language models (VLMs) hold tremendous potential for achieving human-level understanding, their practical deployment remains constrained by input size limitations. Even when integrated with retrieval-augmented generation (RAG), most efforts process visual elements commonly found in regulatory documents as pure texts and struggle to verify the trustworthiness of the retrieved supporting evidences, increasing vulnerability to hallucination. To address these drawbacks, we present a self-reflective multimodal RAG-assisted VLM pipeline that extends standard VLMs from single-pass document interpretation to multiround retrieval-grounded reasoning. Specifically, it augments existing VLMs with an external multimodal RAG mechanism, moving beyond text-only retrieval by jointly leveraging visual representations and semantic summaries to identify relevant evidence pages. Furthermore, an iterative self-reflection is incorporated to evaluate evidence sufficiency and trigger adaptive question refinement, thus enhancing response reliability. This pipeline was evaluated using a 794 question-answering pairs compiled from 12 divisions of a construction specification, covering three representative question types—information extraction, single-modal reasoning, and multimodal reasoning. Results showed substantial performance gains over traditional, single-model, and multimodal RAG-assisted baselines. More importantly, fine-grained analyses revealed that the proposed pipeline is particularly effective for complex engineering management scenarios—such as interpreting multimodal regulatory requirements, verifying compliance conditions embedded across late-document pages, and synthesizing information from text, tables, and figures. By enabling accurate, context-aware comprehension of lengthy construction regulatory documents without additional model training, the proposed pipeline offers a practical and generalizable tool for engineering management workflows. It has the potential to support compliance verification, reduce interpretation errors, and enhance the timeliness and quality of decision-making in construction management.",
+    "venue": "Journal of Management in Engineering",
+    "doi": "10.1061/jmenea.meeng-7498",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 11,
+    "reasons": [
+      "strong phrase: multimodal retrieval-augmented",
+      "large multimodal model",
+      "retrieval",
+      "multiple modalities",
+      "RAG",
+      "evidence grounding"
+    ],
+    "suggested_section": "Visual Document Retrieval and RAG",
+    "status": "needs-review"
+  },
+  {
+    "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+    "paper_url": "https://arxiv.org/abs/2611.31198",
+    "published": "2026-11-23",
+    "authors": [
+      "Rui Sun",
+      "Junhua Huang",
+      "Luca Zancato",
+      "Md Mofijul Islam",
+      "Kai-Wei Chang"
+    ],
+    "abstract": "Recent multimodal search agents use reasoning, vision, and live web search across many turns to answer questions beyond parametric knowledge by orchestrating a small library of hand-crafted search and visual tools. However, the library is laborious to create and maintain, and frozen when new query types, evidence formats, and failure modes are encountered in the wild. Human practitioners, by contrast, cope with insufficient tools by fashioning new ones from familiar parts and reusing them across tasks. Inspired by this, we propose ToolSmith, an automatic tool-generation framework that grows and reuses modules on top of a lean base tool library. We evaluate ToolSmith on three in-domain multimodal search benchmarks and ten out-of-domain benchmarks under a VLM-as-a-Judge protocol. ToolSmith consistently improves over the base library across deployed agents of varying scales, with larger backbones reaping greater gains, demonstrating the scalability of the approach. Our code and data are available at https://threesr.github.io/toolsmith/.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2611.31198",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 11,
+    "reasons": [
+      "strong phrase: multimodal search agent",
+      "agent or planning",
+      "large multimodal model",
+      "retrieval",
+      "multiple modalities",
+      "evidence grounding"
+    ],
+    "suggested_section": "Agentic Multimodal Search",
+    "status": "needs-review"
+  },
+  {
+    "title": "ADAPTIVE MULTIMODAL RETRIEVAL-AUGMENTED GENERATION WITH CONTEXT-AWARE HALLUCINATION DETECTION FOR RELIABLE KNOWLEDGE SYSTEMS",
+    "paper_url": "https://doi.org/10.65713/ijsitv2i402",
+    "published": "2026-10-24",
+    "authors": [
+      "Yaswanth Reddy Vada",
+      "Ardhala Bala Krishna"
+    ],
+    "abstract": "This paper investigates adaptive retrieval and hallucination detection in Retrieval-Augmented Generation (RAG) systems using independently verified data. It develops a knowledge corpus of 44 arXiv abstracts, 108 questions, and a synthetic benchmark of 432 labelled examples to evaluate TF-IDF, BM25, and Latent Semantic Analysis (LSA) retrieval methods. TF-IDF achieves the highest Recall@1 (94.4%), while Gradient Boosting performs best in hallucination detection, with an F1-score of 0.962 and ROC-AUC of 0.982. The results reveal that retrieving additional passages can increase ungrounded answers due to distractor passages. Furthermore, the detector trained on synthetic data struggles to identify real pipeline failures, highlighting the impact of distribution shift. An adaptive retrieval strategy based on detector confidence achieves comparable groundedness to an oracle retrieval policy while expanding the context for only 11.1% of questions. A supplementary cross-modal experiment demonstrates promising text-to-image retrieval performance. The study provides a reproducible framework for evaluating adaptive retrieval, hallucination detection, and multimodal retrieval in RAG systems.",
+    "venue": "IJSIT",
+    "doi": "10.65713/ijsitv2i402",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 10,
+    "reasons": [
+      "strong phrase: multimodal retrieval-augmented",
+      "retrieval",
+      "multiple modalities",
+      "RAG",
+      "evidence grounding"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "ClinLab-RAG: A Multimodal RAG System for the Early Verification of Risks in Medical Equipment Supply Chains",
+    "paper_url": "https://doi.org/10.3390/mca31060235",
+    "published": "2026-10-26",
+    "authors": [
+      "Diego Gonzalo Pozo Salas",
+      "Pablo Marcel Recalde Recalde Varela",
+      "Paúl Francisco Baldeón-Egas"
+    ],
+    "abstract": "Checking manually whether a reagent works on a given analyser takes a median of 12.3 min at the distributor we studied. We developed ClinLab-RAG, a retrieval-augmented generation architecture with hybrid search, a product compatibility graph and five LangGraph agents, and evaluated it through Design Science Research on 394 technical and ERP fragments and 175 queries. In the automated evaluation, the submitted architecture raised answer relevancy from 0.416 (keyword retrieval) to 0.522 while faithfulness fell from 0.945 to 0.724; component analyses attribute the gain to the specialised prompt and show that the graph raised context recall at the cost of faithfulness. A revised architecture checks compatibility against the manufacturer’s matrix and hazard classifications against the source safety data sheet deterministically. It raised context recall from 0.416 to 0.460, gave correct verdicts for every recognised equipment–reagent pair and included the complete GHS classification in 14 of 17 safety answers, against 1 of 17 before. Three blinded domain experts rated v2 and the strongest baseline near the ceiling (exactness 1.95 vs. 1.89 of 2; p = 0.180). The system supports verification before dispatch; its effect on procurement errors remains to be measured.",
+    "venue": "Mathematical and Computational Applications",
+    "doi": "10.3390/mca31060235",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 10,
+    "reasons": [
+      "strong phrase: multimodal rag",
+      "agent or planning",
+      "retrieval",
+      "multiple modalities",
+      "RAG"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "MMGraph-Agent: Agentic Multimodal RAG via Cache-Inspired Multimodal Knowledge HyperGraphs",
+    "paper_url": "https://arxiv.org/abs/2611.10657",
+    "published": "2026-11-07",
+    "authors": [
+      "Haoran Luo",
+      "Ziyue Zhu",
+      "Shangyang Wu",
+      "Linhao Luo",
+      "Yikai Guo",
+      "Qika Lin",
+      "Fangzhi Xu",
+      "Jiapu Wang",
+      "Xiaobao Wu",
+      "Yifan Zhu",
+      "Luu Anh Tuan"
+    ],
+    "abstract": "Driven by increasingly complex real-world applications, Retrieval-Augmented Generation (RAG) has evolved from textual pipelines to multimodal settings, comprising two complementary dimensions: knowledge organization and retrieval enhancement. However, existing methods still face challenges of high construction cost, context window limitations, and the lack of unified training across offline and online knowledge sources. To address these challenges, we propose MMGraph-Agent, a unified multimodal RAG framework based on cache-inspired multimodal knowledge hypergraphs. MMGraph-Agent enables extremely lightweight hypergraph construction with zero API cost and dynamic memory-based retrieval that alleviates long-context issues. Experiments across offline, online, and joint retrieval settings demonstrate consistent improvements in performance, efficiency, and architectural unification. Our software and data are publicly available at https://github.com/LHRLAB/MMGraph-Agent.",
+    "venue": "NeurIPS 2026",
+    "doi": "",
+    "arxiv_id": "2611.10657",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 10,
+    "reasons": [
+      "strong phrase: multimodal rag",
+      "agent or planning",
+      "retrieval",
+      "multiple modalities",
+      "RAG"
+    ],
+    "suggested_section": "Agentic Multimodal Search",
+    "status": "needs-review"
+  },
+  {
+    "title": "Multimodal retrieval-augmented generation for domain knowledge enhancement in large language models",
+    "paper_url": "https://doi.org/10.1117/12.3133623",
+    "published": "2026-11-12",
+    "authors": [
+      "Xinxin Zhao"
+    ],
+    "abstract": "Large language models are susceptible to problems such as lagging parameter knowledge updates, insufficient alignment of textual and graphical evidence, and incomplete factual basis for answers in domain-specific question answering. To address these issues, a domain-consistent multimodal retrieval enhancement generation framework, DC-MRAG, is proposed. This framework comprises four modules: domain anchor index, hierarchical cross-modal retrieval, evidence consistency fusion, and uncertainty-aware generation. It achieves unified representation of textual and graphical evidence through domain concept constraints, utilizes multi-factor scoring for candidate recall and re-ranking, compresses context based on evidence support, and controls generation risk through confidence calibration and selective secondary retrieval. Under a unified example experimental setting, the proposed method achieves an exact match rate of 84.9%, a recall@5 rate of 91.4%, an answer fidelity of 94.2%, and a phantom rate reduction to 4.6%. Compared to RAMQA, the exact match rate is improved by 4.2 percentage points, the phantom rate is relatively reduced by 41.03%, context tokens are reduced by 26.99%, P95 response latency is reduced by 23.43%, and throughput is increased by 28.85%. The results show that the collaborative design of domain indexing, cross-modal retrieval, evidence fusion, and generative calibration can improve the accuracy, evidence reliability, and online service efficiency of knowledge-based question answering.",
+    "venue": "International Conference on Optical Signal Processing and Intelligent Algorithms (OSPIA 2026)",
+    "doi": "10.1117/12.3133623",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 10,
+    "reasons": [
+      "strong phrase: multimodal retrieval-augmented",
+      "retrieval",
+      "multiple modalities",
+      "RAG",
+      "evidence grounding"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "Pix2Evidence: A Multimodal RAG System for Text and Visual Evidence",
+    "paper_url": "https://arxiv.org/abs/2610.41335",
+    "published": "2026-10-30",
+    "authors": [
+      "Ziniu Liu",
+      "Xiaoyang Chen",
+      "Dezhi Ye",
+      "Jie Liu",
+      "Jin Ma",
+      "Hao Deng"
+    ],
+    "abstract": "Retrieval-augmented generation (RAG) over visually rich documents must find both relevant content and the evidence that supports an answer. Screenshot retrieval preserves images and page structure, but written facts within screenshots also need to be searchable. Moreover, topical relevance alone does not identify which retrieved tile contains evidence for the answer. We introduce Pix2Evidence, a multimodal RAG system that encodes each screenshot tile together with its available transcription into a single fused image--text representation, so that layout and readable text are considered jointly during retrieval. To guide evidence selection, a vision-language teacher describes the visible content that supports each training question. We use these descriptions to adapt the retriever, then rerank the retrieved candidates before answer generation. Extensive experiments demonstrate that Pix2Evidence outperforms state-of-the-art methods. Across five widely-used Wikipedia QA benchmarks, the non-reranked Pix2Evidence leads the main comparison in answer accuracy on four. On MMSearch, it reaches 26.0\\%, 4.4 percentage points above PixelRAG. We will release the code and share derived data where licensing and privacy reviews permit.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2610.41335",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 10,
+    "reasons": [
+      "strong phrase: multimodal rag",
+      "retrieval",
+      "multiple modalities",
+      "RAG",
+      "evidence grounding"
+    ],
+    "suggested_section": "Visual Document Retrieval and RAG",
+    "status": "needs-review"
+  },
+  {
+    "title": "Reasoning-aware multimodal retrieval-augmented generation for evidence-grounded clinical decision support",
+    "paper_url": "https://doi.org/10.1016/j.ibmed.2026.100467",
+    "published": "2026-11",
+    "authors": [
+      "Bao Nguyen",
+      "Hung Pham",
+      "Thien Tran",
+      "Son Dao"
+    ],
+    "abstract": "",
+    "venue": "Intelligence-Based Medicine",
+    "doi": "10.1016/j.ibmed.2026.100467",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 10,
+    "reasons": [
+      "strong phrase: multimodal retrieval-augmented",
+      "retrieval",
+      "multiple modalities",
+      "RAG",
+      "evidence grounding"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "SieveVL: A Sub-Billion Dual-Granularity Evidence Reranker and Localizer for Multimodal Retrieval-Augmented Generation",
+    "paper_url": "https://arxiv.org/abs/2611.40413",
+    "published": "2026-11-30",
+    "authors": [
+      "Haoyue Peng",
+      "Yuan Liu",
+      "Fanliang Hu",
+      "Lei Huang",
+      "Wenli Cai"
+    ],
+    "abstract": "Multimodal retrieval-augmented generation (MRAG) degrades when coarse retrievers pass visually similar distractors, redundant pages, and unpruned forms to strong readers. Existing 2B-8B rerankers perform coarse ordering only without calibration, while visual citation frameworks restrict scope to documents or couple grounding to heavy autoregressive decoding. We propose SieveVL-0.8B, a unified 0.873B evidence sieve (23.68M trainable parameters across unfrozen visual.merger, language-model LoRA, a Yes-No-initialized support head, and a bilinear pointer head) that executes candidate reranking, intra-page region localization, and hierarchical six-strip pruning in decoupled, non-autoregressive forward passes before a frozen 27B reader. Trained under a six-stratum listwise-citation objective with stripped image titles, one frozen SieveVL-0.8B (Main) checkpoint reaches 58.98% 27B accuracy on MRAG-Bench (+1.85 pp over CLIP, 95% CI [+0.07, +3.67]; ahead of a 2.44 times larger ACL 2026 canonical selector and an 8B reranker in point accuracy at 1.51-3.13 times lower latency, reversing CLIP's no-gold distraction drop by +3.02 pp) and outperforms the 2B baseline on 5/6 metrics across all 374 Visual-RAG Section 5.1 pools (62.57% Hit@5; 19.09% Recall@10), cuts 50.9%-84.5% of reader visual tokens across XFUND, MP-DocVQA, and zero-shot English FUNSD given OCR/layout boxes (96.43% Band Hit@1; 0.0% wrong-field recovery), and attains 0.8755 ANLS and 81.83% isolated answer-page accuracy on the 5,019-question ICDAR RRC MP-DocVQA hidden test server (2026-11-26 snapshot, numerically placing #5). Furthermore, its null-anchored listwise calibration variant (Null-Cal) enables zero-tuning $τ=0$ abstention on MRAG-Bench (57.58% accuracy, -12.5% visual tokens) and reaches 0.8714 Top-2 ANLS on MP-DocVQA val.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2611.40413",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 10,
+    "reasons": [
+      "strong phrase: multimodal retrieval-augmented",
+      "retrieval",
+      "multiple modalities",
+      "RAG",
+      "evidence grounding"
+    ],
+    "suggested_section": "Visual Document Retrieval and RAG",
+    "status": "needs-review"
+  },
+  {
+    "title": "SPM-RAG: Structure-Preserving Multimodal RAG for Question Answering over Turkish Integrated Reports",
+    "paper_url": "https://doi.org/10.21203/rs.3.rs-11730482/v1",
+    "published": "2026-11-23",
+    "authors": [
+      "Erdem Nezihi Aksu",
+      "Saliha Yesilyurt",
+      "Sibel Aydemir",
+      "Yakup Genc",
+      "Yusuf Sinan Akgul"
+    ],
+    "abstract": "Abstract Integrated reports combine financial and sustainability disclosures in long, unstandardized documents, and much of their content sits in high-density tables, charts and multi-column layouts. The International Integrated Reporting Framework, which sets out the guiding principles for these reports worldwide, expects them to be balanced and free from material error, a reliability strengthened by internal audit and independent external assurance. In Turkiye, this expectation carries regulatory weight: sustainability reporting is mandatory for large entities and subject to assurance audits. Auditors, standard setters and investors therefore need to find specific facts in these reports reliably. Conventional retrieval-augmented generation (RAG) falls short, because it flattens tables and layouts into plain text, cutting rows off from their headers and passages off from their sections. We present a structure-preserving multimodal RAG (SPM-RAG) method for question answering over Turkish integrated reports. SPM-RAG splits each report into a structured text stream and a stream of extracted tables and charts, and queries both in parallel. A three-phase chunking algorithm keeps every table intact with its column headers and every chunk inside its section hierarchy, while the visual stream encodes only the extracted tables and charts, not whole pages, as multi-vector embeddings. On 46 Turkish integrated reports and 1,380 question–answer pairs, scored by a large language model acting as judge, SPM-RAG reaches 0.82 Context Recall, 0.82 Context Precision and 0.71 Answer Accuracy, 14 percentage points above the strongest baseline. Because every answer is traceable to its evidence, SPM-RAG offers a practical basis for verifying sustainability disclosures at scale.",
+    "venue": "",
+    "doi": "10.21203/rs.3.rs-11730482/v1",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 10,
+    "reasons": [
+      "strong phrase: multimodal rag",
+      "retrieval",
+      "multiple modalities",
+      "RAG",
+      "evidence grounding"
+    ],
+    "suggested_section": "Visual Document Retrieval and RAG",
+    "status": "needs-review"
+  },
+  {
+    "title": "VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents",
+    "paper_url": "https://arxiv.org/abs/2611.35691",
+    "published": "2026-11-26",
+    "authors": [
+      "Zixian Guo",
+      "Feng Zhu",
+      "Rongzhi Zhang",
+      "Jiarui Zhao",
+      "Lingchuan Liu",
+      "Fan Yang",
+      "Xunliang Cai",
+      "Lei Zhang",
+      "Wangmeng Zuo"
+    ],
+    "abstract": "With recent advances in training data synthesis, multimodal deep search agents can integrate interleaved textual and visual evidence to guide subsequent searches and answer complex questions. Yet many questions in existing training datasets require little further visual reasoning once the agent identifies the entity depicted in the image. To encourage visual evidence gathering and multimodal reasoning, we introduce a novel data synthesis pipeline for questions that require agents to continuously resolve visual clues across successive searches. Specifically, we compare semantically related images to construct visual clues that distinguish the target image from plausible alternatives. To follow the clue, the agent must conduct close visual inspection and identify further search and reasoning directions. To increase the complexity of the reasoning paths, we further construct questions with complementary reasoning chains so that each chain alone leaves several plausible answers, while their combination uniquely determines the answer. Together, these mechanisms encourage close visual inspection and evidence integration across multiple searches. We use these questions to train a 9B multimodal search agent, VGR-Searcher, through supervised fine-tuning on teacher demonstrations followed by reinforcement learning. VGR-Searcher outperforms prior specialized search agents on all ten visual search benchmarks, with a substantial lead of 14.7 percentage points on BrowseComp-V$^3$. We will release the full stack of data construction and model training to support reproducible research on multimodal agentic search.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2611.35691",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 10,
+    "reasons": [
+      "strong phrase: multimodal search agent",
+      "agent or planning",
+      "retrieval",
+      "multiple modalities",
+      "evidence grounding"
+    ],
+    "suggested_section": "Agentic Multimodal Search",
+    "status": "needs-review"
+  },
+  {
+    "title": "A MULTIMODAL RETRIEVAL AUGMENTED GENERATION WORKFLOW FOR AUTOMATED CIRCUIT NETLIST AND BOM EXTRACTION FROM COMPLEX SCHEMATICS",
+    "paper_url": "https://doi.org/10.62441/actainnovations.v64i1s.3787",
+    "published": "2026-10-30",
+    "authors": [],
+    "abstract": "",
+    "venue": "Acta Innovations",
+    "doi": "10.62441/actainnovations.v64i1s.3787",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 9,
+    "reasons": [
+      "strong phrase: multimodal retrieval augmented",
+      "retrieval",
+      "multiple modalities",
+      "RAG"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "A multimodal retrieval-augmented framework for geotechnical soil classification using cross vision-text embeddings and LLM reasoning",
+    "paper_url": "https://doi.org/10.1016/j.aei.2026.104971",
+    "published": "2026-11",
+    "authors": [
+      "Pierre Guy Atangana Njock",
+      "Zhen-Yu Yin",
+      "Hao-Ruo XU",
+      "Ning Zhang"
+    ],
+    "abstract": "",
+    "venue": "Advanced Engineering Informatics",
+    "doi": "10.1016/j.aei.2026.104971",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 9,
+    "reasons": [
+      "strong phrase: multimodal retrieval-augmented",
+      "retrieval",
+      "multiple modalities",
+      "RAG"
+    ],
+    "suggested_section": "Universal Multimodal Retrievers",
+    "status": "needs-review"
+  },
+  {
+    "title": "A scientometric study of retrieval-augmented generation research: Mapping the intellectual landscape of a transformative AI paradigm",
+    "paper_url": "https://doi.org/10.5267/j.ijdns.2026.24",
+    "published": "2027-01-01",
+    "authors": [
+      "Mahdi Shirdeli",
+      "Ali Shirdeli",
+      "Shahpour Alirezaee"
+    ],
+    "abstract": "This scientometric study provides a comprehensive analysis of the intellectual landscape surrounding Retrieval-Augmented Generation (RAG), a transformative paradigm that addresses fundamental limitations of Large Language Models by grounding generative outputs in external knowledge sources. Analyzing 200 highly cited Scopus-indexed publications from 2006 to 2026, this study employs bibliometric techniques including citation analysis, co-authorship network analysis, keyword co-occurrence analysis, and thematic evolution mapping to characterize the field's development trajectory, intellectual structure, and emerging frontiers. The findings reveal exponential growth in RAG research since 2020, with a 215.7% compound annual growth rate between 2020 and 2023, accelerating dramatically after 2024. The United States and China emerge as dominant contributors, supported by a collaborative “Triple Helix” network linking academia, industry, and government. Thematic analysis identifies six major research clusters: foundational RAG architectures, biomedical and healthcare applications, educational applications, legal and compliance applications, industrial and manufacturing applications, and multimodal RAG systems. Evaluation practices reveal fragmentation with over 40 distinct metrics employed across studies. Key challenges identified include hallucination mitigation, computational efficiency, retrieval quality optimization, and privacy preservation. Emerging directions include agentic RAG systems, graph-based retrieval, iterative retrieval-generation synergy, and personalized RAG applications. This study contributes a data-driven roadmap for navigating this rapidly evolving field and identifies priority areas for future investigation.",
+    "venue": "Scientometrica",
+    "doi": "10.5267/j.ijdns.2026.24",
+    "arxiv_id": "",
+    "sources": [
+      "OpenAlex"
+    ],
+    "score": 9,
+    "reasons": [
+      "strong phrase: multimodal rag",
+      "agent or planning",
+      "retrieval",
+      "multiple modalities",
+      "RAG",
+      "evidence grounding"
+    ],
+    "suggested_section": "Surveys and Roadmaps",
+    "status": "needs-review"
+  },
+  {
+    "title": "A survey on medical multimodal retrieval-augmented generation (RAG)",
+    "paper_url": "https://doi.org/10.1016/j.hcc.2026.100415",
+    "published": "2026-12",
+    "authors": [
+      "Ruipeng Wang",
+      "Jian Wang",
+      "Yan Huang",
+      "Haiyang Guo",
+      "Junjie Pang"
+    ],
+    "abstract": "",
+    "venue": "High-Confidence Computing",
+    "doi": "10.1016/j.hcc.2026.100415",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 9,
+    "reasons": [
+      "strong phrase: multimodal retrieval-augmented",
+      "retrieval",
+      "multiple modalities",
+      "RAG"
+    ],
+    "suggested_section": "Surveys and Roadmaps",
+    "status": "needs-review"
+  },
+  {
+    "title": "BiFocus: Evidence-Grounded Patch and Query-Token Calibration for Visual Document Retrieval",
+    "paper_url": "https://doi.org/10.1145/3799682.3840605",
+    "published": "2026-11-06",
+    "authors": [
+      "Jiangyue Chen",
+      "Li Yao",
+      "Yuanyang Zhang",
+      "Xinwei Li"
+    ],
+    "abstract": "",
+    "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+    "doi": "10.1145/3799682.3840605",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 9,
+    "reasons": [
+      "strong phrase: visual document retrieval",
+      "retrieval",
+      "multiple modalities",
+      "evidence grounding"
+    ],
+    "suggested_section": "Visual Document Retrieval and RAG",
+    "status": "needs-review"
+  },
+  {
+    "title": "Defining Page-Centric Visual Document Retrieval and Evaluating Existing Benchmarks",
+    "paper_url": "https://arxiv.org/abs/2610.41360",
+    "published": "2026-10-30",
+    "authors": [
+      "Chongzhi Zhang",
+      "Yuqi Zuo",
+      "Aixin Sun"
+    ],
+    "abstract": "In modern information retrieval (IR), documents are increasingly encountered as structured sequences of visually rich, paginated units, rather than as flat text. Example documents encountered in our daily life include Word files, PDFs, and slide decks. Free text-centric retrieval systems either ignore this structure entirely or destroy it through arbitrary passage chunking. In this paper, we formulate page-centric Visual Document Retrieval (VDR) with pages as the fundamental indexing units and document context available for assessing page relevance. The formulation distinguishes two retrieval granularities, page and document, and three retrieval paradigms: independent-item, evidence-set, and iterative retrieval. We then assess 42 benchmarks using eight criteria covering corpus characteristics, query construction, relevance annotation, and ranking support. Our analysis shows two main findings on current VDR research. First, evaluation remains concentrated on page-level independent-item retrieval, with fewer resources supporting document-level, evidence-set, and iterative settings. Second, queries originating from real user information needs independently of target corpus content and graded relevance judgments are uncommon, while the coverage and verification of relevance judgments vary substantially. Both findings reveal gaps between the capabilities applications require and those existing evaluation protocols can establish. We provide benchmark selection guidance and identify priorities for future benchmark design, emphasizing alignment between task requirements, relevance semantics, and evaluation protocols.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2610.41360",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 9,
+    "reasons": [
+      "strong phrase: visual document retrieval",
+      "retrieval",
+      "multiple modalities",
+      "evidence grounding"
+    ],
+    "suggested_section": "Visual Document Retrieval and RAG",
+    "status": "needs-review"
+  },
+  {
+    "title": "DualG-MRAG: Decoupling Macro-Reasoning and Micro-Matching for Multimodal Retrieval-Augmented Generation",
+    "paper_url": "https://doi.org/10.1145/3767308.3836271",
+    "published": "2026-11-09",
+    "authors": [
+      "Jiacheng Tao",
+      "Qingyun Sun",
+      "Haonan Yuan",
+      "Ziwei Zhang",
+      "Jianxin Li"
+    ],
+    "abstract": "",
+    "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+    "doi": "10.1145/3767308.3836271",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 9,
+    "reasons": [
+      "strong phrase: multimodal retrieval-augmented",
+      "retrieval",
+      "multiple modalities",
+      "RAG"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "Edge-Native Multimodal RAG: Hardware-Aware Quantization and Architectural Optimization for Consumer GPUs",
+    "paper_url": "https://arxiv.org/abs/2611.14924",
+    "published": "2026-11-11",
+    "authors": [
+      "Zahraa Selim",
+      "Menna Hamed",
+      "Wesam Ahmed",
+      "Sohyla Said",
+      "Sara Basheer",
+      "Rami Zewail"
+    ],
+    "abstract": "Deployment of retrieval-augmented generation (RAG) for Edge-AI is constrained by memory and bandwidth limitations. A standard 7B parameter model consumes 14 GB Video Random Access Memory (VRAM) in half-precision (FP16), precluding co-location of vector indices and Key-Value (KV) caches. This paper presents an engineering integration and empirical evaluation of a multimodal RAG framework optimized for consumer-grade Turing hardware (e.g., NVIDIA Tesla T4). Our system-level analysis identifies a critical trade-off: while generative pre-trained transformer quantization (GPTQ) offers superior throughput (51.6 tok/s), it exhibits significant context instability at 2048+ tokens on Turing architectures. Conversely, NormalFloat 4-bit (NF4) maintains robust long-context performance with viable latency (81 ms/tok). By coupling NF4 with a decoupled Florence-2 vision integration, we achieve visual reasoning with only 430 MB VRAM overhead. Furthermore, empirical observations of prompt-induced search space pruning show that structured prompting reduces latency by 47% without altering computational intensity (1.88 GFLOPs/token). The integrated architecture maintains an 8.37 GB footprint, establishing a viable RAG pipeline for 12-16 GB GPUs. Finally, structured few-shot prompting effectively compensates for quantization-induced reasoning loss, restoring mathematical accuracy from 35.0% to 92.0% across 200 trials.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2611.14924",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 9,
+    "reasons": [
+      "strong phrase: multimodal rag",
+      "retrieval",
+      "multiple modalities",
+      "RAG"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "EMR2A: Evidence-Grounded Multimodal Retrieval with Reasoning Audit for interpretable pneumonia subtyping",
+    "paper_url": "https://doi.org/10.1016/j.bspc.2026.111011",
+    "published": "2026-11",
+    "authors": [
+      "Xiyao Wang",
+      "Liang Liu",
+      "Lu Gan",
+      "Yang Dai",
+      "Miao Zhu",
+      "Xihe Qiu",
+      "Leilei Xu"
+    ],
+    "abstract": "",
+    "venue": "Biomedical Signal Processing and Control",
+    "doi": "10.1016/j.bspc.2026.111011",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 9,
+    "reasons": [
+      "strong phrase: multimodal retrieval",
+      "retrieval",
+      "multiple modalities",
+      "evidence grounding"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "FAIRP: Fidelity-Aware Image-Only Retrieval Poisoning in Multimodal RAG",
+    "paper_url": "https://arxiv.org/abs/2611.39866",
+    "published": "2026-11-29",
+    "authors": [
+      "Shuo Ju",
+      "Huashan Chen",
+      "Haotang Li",
+      "Kebin Peng",
+      "Feng Liu",
+      "Sen He",
+      "Han Xu"
+    ],
+    "abstract": "Existing knowledge base (KB) poisoning attacks on multimodal retrieval-augmented generation (RAG) typically rely on attacker-crafted misleading text or images designed around predefined outputs. We propose FAIRP (Fidelity-Aware Image-only Retrieval Poisoning), an image-only poisoning framework that manipulates retrieval without controlling paired text, specifying target answers, or using gradients from the downstream vision-language model (VLM). Starting from images unrelated to the query, the attacker optimizes pixel perturbations to improve their retrieval rankings; after submission, the KB automatically generates paired text through the normal ingestion process. The resulting image-text records compete with existing records for retrieval, alter evidence selection, and turn correct Clean-RAG answers into incorrect ones, while the original KB records and all model parameters remain unchanged. We evaluate our method on InfoSeek using three retrievers under three retrieval configurations and four VLMs, achieving average ASRs of 77.6% and 51.6% for fixed-query and category-shared attacks, respectively. Experiments with two models, each serving as both the retriever and captioner, demonstrate that our attack can manipulate retrieval while preserving caption fidelity, revealing differences in task-specific visual feature utilization. Further analyses examine attack effectiveness through question reformulation, transferability, and ablation studies.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2611.39866",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 9,
+    "reasons": [
+      "strong phrase: multimodal retrieval-augmented",
+      "large multimodal model",
+      "retrieval",
+      "multiple modalities",
+      "RAG",
+      "evidence grounding"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "Knowledge-Enhanced Multimodal Retrieval-Augmented Detection of Plant Diseases",
+    "paper_url": "https://doi.org/10.32604/cmc.2026.087291",
+    "published": "2027-01-01",
+    "authors": [
+      "Outmane Bourkoukou",
+      "Khadija Ghommat"
+    ],
+    "abstract": "Plant diseases pose a crucial challenge to global food security, causing major annual crop losses that threaten economic stability in agricultural communities. Traditional detection methods face scalability limitations and often depend on human expertise, leading to subjective inconsistencies in diagnosis. This study presents a multimodal Retrieval-Augmented Generation (MRAG) framework for plant disease analysis, integrating large language models (LLMs) with leaf symptom classification and semantic data retrieval to deliver accurate, context-aware insights. The proposed architecture employs a dual-encoder structure to align visual features with textual knowledge, ensuring semantic matching between observed symptoms and agronomic records. In contrast to conventional approaches, the system uses a structured knowledge base and LLM capabilities, consequently reducing dependence on large labeled datasets and minimizing overfitting risks associated with deep learning models. Experimental evaluations across multiple benchmark models confirm the effectiveness of the framework in producing relevant and precise responses, with quantitative analysis demonstrating outstanding performance in terms of diagnostic accuracy and retrieval relevance compared to baseline classifiers. These findings indicate the system’s potential for early disease detection and informed crop management decision-making. By enhancing adaptability and diagnostic accuracy, the MRAG framework offers a sustainable solution to agricultural challenges intensified by climate change and resource constraints, eventually supporting resilient farming systems and contributing to long-term food security goals.",
+    "venue": "Computers, materials & continua/Computers, materials & continua (Print)",
+    "doi": "10.32604/cmc.2026.087291",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref",
+      "OpenAlex"
+    ],
+    "score": 9,
+    "reasons": [
+      "strong phrase: multimodal retrieval-augmented",
+      "retrieval",
+      "multiple modalities",
+      "RAG"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "Open Multimodal Retrieval-Augmented Factual Image Generation",
+    "paper_url": "https://doi.org/10.1145/3767308.3835240",
+    "published": "2026-11-09",
+    "authors": [
+      "Yang Tian",
+      "Fan Liu",
+      "Jingyuan Zhang",
+      "Wei Bi",
+      "Yupeng Hu",
+      "Liqiang Nie"
+    ],
+    "abstract": "",
+    "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+    "doi": "10.1145/3767308.3835240",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 9,
+    "reasons": [
+      "strong phrase: multimodal retrieval-augmented",
+      "retrieval",
+      "multiple modalities",
+      "RAG"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+    "paper_url": "https://arxiv.org/abs/2612.02432",
+    "published": "2026-12-01",
+    "authors": [
+      "Yanqing Liu",
+      "Letian Zhang",
+      "Huaxiu Yao",
+      "Zeyu Zheng",
+      "Yuyin Zhou",
+      "Cihang Xie"
+    ],
+    "abstract": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-competitive performance and fully open post-training. Built on Qwen3.5 backbones over 122 datasets (51M curated query-target pairs), our two-stage recipe pairs contrastive learning with decoupled distillation. Across 2B-9B, OpenEmbed matches or approaches leading industry models on MMEB-V2, scoring 81.1 on its 36 image tasks (including a state-of-the-art 97.6 on grounding) and 82.4 on 24 visual-document tasks at 9B. OpenEmbed-2B exceeds the strongest prior fully open 2B model (VLM2Vec-V2) by 14 points on images and 11 on visual documents. OpenEmbed-9B also surpasses public benchmark results for Google, Amazon, and Voyage APIs on DOCCI and ViDoRe V3. Controlled ablations show that broader task coverage, lightweight vision adaptation, explicit page negatives, and decoupled distillation drive these gains. We release our data, code, and weights to support fully reproducible multimodal embedding research.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2612.02432",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 9,
+    "reasons": [
+      "strong phrase: multimodal embedding",
+      "large multimodal model",
+      "retrieval",
+      "multiple modalities"
+    ],
+    "suggested_section": "Visual Document Retrieval and RAG",
+    "status": "needs-review"
+  },
+  {
+    "title": "Teaching Time Without Losing General Retrieval: Adapting Multimodal Embeddings for Time-Sensitive Video Retrieval",
+    "paper_url": "https://arxiv.org/abs/2611.32971",
+    "published": "2026-11-24",
+    "authors": [
+      "Toya Oyama",
+      "Rainer Lienhart",
+      "Shin'ichi Satoh"
+    ],
+    "abstract": "In text-to-video retrieval, MLLM-based embedding models do well when the text describes the scene (general retrieval), but poorly when it describes actions and their direction (time-sensitive retrieval). TARA, a pioneering work, fine-tunes such a model on text triplets with temporal hard negatives; it improves time-sensitive retrieval but lowers general retrieval (mean R@1 over six benchmarks in our rerun on Qwen3-VL-Embedding-8B: 58.4->44.8), and its released model keeps general retrieval only when ensembled with Qwen3-VL-Embedding. Our goal is strong general and time-sensitive retrieval with one model and one vector per clip. Three findings lead to three simple components. Keep loss: general retrieval follows how far the output embeddings drift from the base model, not how far the weights move; we therefore keep them near the base model, which keeps most general retrieval even without general-domain data. Pair loss: the text embeddings of an action description and its reversed-direction version are well separated, but the video embeddings of a clip and its reversed copy are close; we therefore widen the gap between the video embeddings of each clip and its reversed copy, in the direction of the difference between their two text embeddings. Middle-layer LoRA: frames are combined in the middle layers, and temporal information peaks in or just after them; we therefore train LoRA only on these layers, which nearly matches training all weights on most time-sensitive benchmarks with 0.15% of the parameters and keeps general retrieval better. General R@1 stays at 58.4, while R@1 with each clip's reversed copy in the gallery rises from 55.5 to 63.2; the gains carry over to unseen benchmarks and InternVL2-8B-RA. The keep loss is also a remedy for the TARA recipe (general R@1: 44.8->57.8), and ensembling TARA with Ours gives the highest scores on RTime and unseen CiA among the compared models.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2611.32971",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 9,
+    "reasons": [
+      "strong phrase: multimodal embedding",
+      "large multimodal model",
+      "retrieval",
+      "multiple modalities"
+    ],
+    "suggested_section": "Universal Multimodal Retrievers",
+    "status": "needs-review"
+  },
+  {
+    "title": "AdaMerge: Tuning-Free Patch Compression for Multi-Vector Visual Document Retrieval",
+    "paper_url": "https://doi.org/10.1145/3799682.3840026",
+    "published": "2026-11-06",
+    "authors": [
+      "Jianxin You",
+      "Kun Ni"
+    ],
+    "abstract": "",
+    "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+    "doi": "10.1145/3799682.3840026",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 8,
+    "reasons": [
+      "strong phrase: visual document retrieval",
+      "retrieval",
+      "multiple modalities"
+    ],
+    "suggested_section": "Visual Document Retrieval and RAG",
+    "status": "needs-review"
+  },
+  {
+    "title": "Aligned Machine: A Benchmark for Evaluating Multimodal Embedding Similarity via Human Comparative Judgements",
+    "paper_url": "https://arxiv.org/abs/2611.33594",
+    "published": "2026-11-25",
+    "authors": [
+      "Jiechen Li",
+      "Hannah Groos",
+      "Brinnae Bent"
+    ],
+    "abstract": "Embedding models increasingly inform how people search, recommend, and retrieve information, yet we lack credible ways to test whether these similarity judgments reflect how humans understand meaning. Existing benchmarks typically rely on static, expert-labeled pairs with coarse Likert-style annotations, limiting scalability and making it difficult to obtain consistent, high-confidence annotations. We introduce Aligned Machine, an interactive, public-facing platform that transforms broad participation into a continuously growing Human-Aligned Similarity Benchmark (HASB) for evaluating semantic alignment in embedding-based systems. Participants complete a cognitively-natural, forced-choice task, comparing two pairs of items (text or images) and selecting which pair is more similar. This comparative design is accessible to non-experts, yields clean preference data, and supports robust aggregation. We report results from an initial deployment with 115 participants contributing 2,875 total labeled pairs and 872 unique pairs. Using HASB, we evaluated 12 widely used embedding models and found only partial alignment between embedding similarity and human judgments. Text-only models consistently achieve higher overall agreement than multimodal models, while multimodal performance varies systematically by task type: alignment is strongest for image-image comparisons, weaker for image-text comparisons, and lowest for text-text comparisons. Aligned Machine is designed to evolve over time as participation grows, supporting longitudinal analysis, domain-specific studies, bias detection, and measurement of concept drift across model versions. By combining accessible public participation with rigorous comparative evaluation, HASB provides a scalable and accountable framework for auditing semantic alignment in embedding models.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2611.33594",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 8,
+    "reasons": [
+      "strong phrase: multimodal embedding",
+      "retrieval",
+      "multiple modalities"
+    ],
+    "suggested_section": "Universal Multimodal Retrievers",
+    "status": "needs-review"
+  },
+  {
+    "title": "CruxSearch: Benchmarking Reasoning-Intensive Multimodal Agentic Search",
+    "paper_url": "https://arxiv.org/abs/2612.02042",
+    "published": "2026-12-01",
+    "authors": [
+      "Minhao Sun",
+      "Eric Tao",
+      "Li Huang",
+      "Liyan Liu",
+      "Zhijing Wu",
+      "Xiaohan Yu",
+      "Lang Mei",
+      "Chao Feng",
+      "Jinchao Ma",
+      "Sichen Kang",
+      "Siyu Mo",
+      "Ziao Ma",
+      "Ying Wang",
+      "Chong Chen"
+    ],
+    "abstract": "Multimodal search agents gather evidence from the open web and reason over incomplete observations. While recent benchmarks heavily involve image retrieval and inspection, visual evidence often serves as a superficial component rather than a driver for compositional or cross-modal validation reasoning. As a result, agents can succeed without intensive reasoning, leaving intermediate inference untested. To bridge this gap, we introduce CruxSearch, a benchmark of 223 tasks featuring a Reasoning-in-the-Loop design that demands intensive reasoning throughout the search process. The benchmark spans four task families: Correction, Reduction, Clue Unification, and X-View Closure. These tasks respectively involve correcting factual image edits through web-based verification, narrowing candidate sets via visual constraints, connecting independent clues through shared entities or events, and aligning complementary views. Experiments across 19 proprietary and open-source models show that current agents remain far from solving reasoning-intensive multimodal search, with even the top-performing Claude-Opus-5.5 achieving only 62.78% accuracy. These results underscore persistent challenges in iterative visual seeking, candidate refinement, and cross-modal verification.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2612.02042",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 8,
+    "reasons": [
+      "strong phrase: multimodal search agent",
+      "agent or planning",
+      "retrieval",
+      "multiple modalities",
+      "evidence grounding"
+    ],
+    "suggested_section": "Agentic Multimodal Search",
+    "status": "needs-review"
+  },
+  {
+    "title": "GEMS-RAG: Graph-grounded Engineering Multimodal Standards Retrieval-Augmented Generation",
+    "paper_url": "https://arxiv.org/abs/2610.33277",
+    "published": "2026-10-23",
+    "authors": [
+      "Abdul Hannan Azad",
+      "Irvin Wang",
+      "Jiwan Jiang",
+      "Chenchen Kuai",
+      "Bofeng Cao",
+      "Keshu Wu",
+      "Yuzhou Wang",
+      "Xiaopeng Li",
+      "Yang Zhou"
+    ],
+    "abstract": "Engineering standards are challenging knowledge sources for large language models (LLMs) because they are hierarchical, multimodal, and densely connected through figures, tables, cross-references, and normative rules. Existing retrieval-augmented generation (RAG) methods often rely on unstructured text retrieval and struggle with questions requiring joint reasoning over textual provisions, visual specifications, and document structure. We propose GEMS-RAG (Graph-grounded Engineering Multimodal Standards Retrieval-Augmented Generation), a framework for grounded reasoning over engineering standards. GEMS-RAG combines hierarchical parsing, fine-grained visual entity extraction, multimodal knowledge graph construction, and graph-grounded hybrid retrieval. Instead of treating figures as monolithic images, it decomposes them into meaningful visual entities linked to textual provisions, engineering concepts, and regulatory rules. During inference, dense, sparse, and visual retrieval are combined with graph expansion to identify relevant evidence across text, figures, and document structure. We evaluate GEMS-RAG on the Manual on Uniform Traffic Control Devices (MUTCD), a large engineering standard containing egulations, technical drawings, and standardized traffic-control devices. Results show that graph-grounded multimodal retrieval improves retrieval effectiveness and question-answering performance over text-only, multimodal, and graph-based RAG baselines. Beyond MUTCD, GEMS-RAG offers a general framework for reasoning over engineering codes, technical manuals, regulatory documents, and scientific standards in safety-critical applications.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2610.33277",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 8,
+    "reasons": [
+      "strong phrase: multimodal retrieval",
+      "retrieval",
+      "multiple modalities",
+      "RAG",
+      "evidence grounding"
+    ],
+    "suggested_section": "Visual Document Retrieval and RAG",
+    "status": "needs-review"
+  },
+  {
+    "title": "GERF: AToken-Efficient Multimodal Retrieval Framework for Schema-Guided Scientific Information Extraction",
+    "paper_url": "https://doi.org/10.20944/preprints202611.2295.v1",
+    "published": "2026-11-23",
+    "authors": [
+      "Yiyu Qian",
+      "Xing Wu"
+    ],
+    "abstract": "Scientific information extraction (IE) is a fundamental component of AI for Science, transforming experimental knowledge embedded in scientific literature into structured and traceable data for evidence synthesis, scientific database construction, and data-driven discovery. However, critical experimental details are often distributed across text, tables, figures, captions, and surrounding discussion, making them difficult to recover using conventional text-only extraction. Existing LLM-based and multimodal RAG pipelines typically rely on full-document context or coarse page-level retrieval, introducing substantial irrelevant evidence and high textual and visual token costs. We propose GERF, a Graph-based Evidence Retrieval Framework for token-efficient, schema-guided multimodal scientific IE. GERF represents each article as a heterogeneous evidence graph that connects schema fields, text chunks, figures, and figure-derived content through semantic and structural relations. Using schema fields as retrieval anchors, GERF combines direct semantic retrieval, Random Walk with Restart, and null-aware evidence expansion to construct compact, field-specific multimodal evidence packages. Visual interpretation is applied only to graph-selected figures, avoiding indiscriminate processing of the entire document. We evaluate GERF from two complementary perspectives: evidence retrieval quality and pipeline-level input-token consumption. On the expert-annotated SOFC-Exp corpus, GERF retrieves gold-supported evidence for 94.55% of the evaluated field instances, providing broad field-level evidence coverage for downstream extraction. In the token comparison, GERF reduces average input-token usage by 73.40% relative to full-context processing and uses fewer tokens than the evaluated page-level pipelines. These results establish GERF as a fine-grained and token-efficient evidence retrieval foundation for schema-guided scientific IE and broader AI for Science applications.",
+    "venue": "",
+    "doi": "10.20944/preprints202611.2295.v1",
+    "arxiv_id": "2611.28295",
+    "sources": [
+      "Crossref",
+      "arXiv"
+    ],
+    "score": 8,
+    "reasons": [
+      "strong phrase: multimodal rag",
+      "retrieval",
+      "multiple modalities",
+      "RAG",
+      "evidence grounding"
+    ],
+    "suggested_section": "Visual Document Retrieval and RAG",
+    "status": "needs-review"
+  },
+  {
+    "title": "LLM-Compiled Wiki versus RAG for Classroom Question Answering",
+    "paper_url": "https://arxiv.org/abs/2612.02851",
+    "published": "2026-12-01",
+    "authors": [
+      "Brian Wright"
+    ],
+    "abstract": "LLMs are increasingly deployed as course-specific tutors, but their usefulness depends on grounding in vetted course materials that change during the semester. Our prior work built a multimodal retrieval-augmented generation, or RAG, system for a machine learning course, DS3001 Foundations of Machine Learning, and found that retrieval improved grounding but that fixed retrieval strategies were suboptimal, since performance depended on question specificity and context composition. That result motivates a different question: whether how a corpus is structured at ingest time matters more than how much is retrieved at query time. We compare two knowledge representations over the full DS3001 course and its companion online text, 81 documents and about 235k tokens: vector RAG, configured as in our prior study, and an LLM-compiled wiki, following Karpathy's proposal, whose linked concept pages cite their sources and are navigated at question time. Five conditions separate representation from context volume: closed-book generation, bounded RAG retrieval, the RAG corpus in full context, bounded wiki navigation, and the full wiki in context. Navigation and retrieval are also evaluated at two token budgets. We evaluate 100 single-topic, cross-topic, and unanswerable questions, scored by an LLM judge for correctness, context recall and groundedness in course material. At a matched token budget the two representations trade places. Wiki navigation is more accurate on questions that link several course topics, 9.96 vs. 9.49 out of 10 with a 95% CI on the difference of 0.24 to 0.73, because it more often brings every needed source into context. RAG retrieval is slightly ahead on single-topic questions, 9.93 vs. 9.73, where wiki summaries can omit details the raw files contain. For instructors, the results favor a compiled, navigable wiki for robust answers that connect across course topics.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2612.02851",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 8,
+    "reasons": [
+      "strong phrase: multimodal retrieval-augmented",
+      "retrieval",
+      "multiple modalities",
+      "RAG",
+      "evidence grounding"
+    ],
+    "suggested_section": "Visual Document Retrieval and RAG",
+    "status": "needs-review"
+  },
+  {
+    "title": "OmniEVIE: Evidence-Vector-Informed Embedding for Multi-modal Retrieval",
+    "paper_url": "https://arxiv.org/abs/2611.32203",
+    "published": "2026-11-24",
+    "authors": [
+      "Zifei Wang",
+      "Wei Wen",
+      "Qiang Ji",
+      "Qian-Wen Zhang",
+      "Ruizhi Qiao",
+      "He Liu",
+      "Xing Sun",
+      "Qiang Lin"
+    ],
+    "abstract": "Multimodal retrieval must match dense pages, fine-grained entities, ordered video, and agent tools and memory. Single-vector embeddings lose local evidence, cross-encoders reread every recalled item online, and uncompressed late interaction is too large to serve. We present OmniEVIE, a 4.5B multi-vector embedding model covering text, images, visual documents, video, and tools with one compressed index and a three-stage retriever. Each record stores at most 128 int8 vectors of dimension 64 (9,472 bytes, or 8.82 GiB per million records), providing a mean vector, 1-bit signs, and int8 multi-vectors for coarse, middle, and final search while localizing each hit to a page region or video interval. Training, merging, indexing, and retrieval are co-designed: all tasks share one retrieval format, a three-grade evidence check removes false negatives, dynamic sampling follows the baseline-teacher gap, candidates are compressed with ST-HAC during training to match the index, stage-wise and specialist models are merged by parameter block, and a saliency gate with a noise floor refines query scoring. Trained on public datasets, OmniEVIE scores 60.68 (full d=2048 sequence) and 60.06 (K128 x d64 int8 index) on MMEB-V3 (190 tasks), 77.96 on MMEB-V2 (78 tasks), and 62.96 on ViDoRe V3 (48 tasks). On 1M and 5M records, a single-thread query takes 54.2 ms and 120.2 ms (11.1x and 25.3x faster than exact 4096-d single-vector search; 236x and 532x faster than full int8 MaxSim). Video is encoded directly from frames without a parsing model: on QVHighlights (1,083 queries), the peak falls inside the labeled segment for 78.0% of queries and the returned span (18% of video length) intersects it for 94.3% vs. 44.9% random. Weights and code: https://huggingface.co/tencent/OmniEVIE-4B and https://github.com/Tencent/OmniEVIE.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2611.32203",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 8,
+    "reasons": [
+      "strong phrase: multimodal retrieval",
+      "agent or planning",
+      "retrieval",
+      "multiple modalities",
+      "evidence grounding"
+    ],
+    "suggested_section": "Visual Document Retrieval and RAG",
+    "status": "needs-review"
+  },
+  {
+    "title": "One Source, One Vote: Quotienting Multiplicity in Multimodal Retrieval",
+    "paper_url": "https://doi.org/10.1145/3840749.3841571",
+    "published": "2026-11-09",
+    "authors": [
+      "Qiwei Yan",
+      "Zhongyan Hou"
+    ],
+    "abstract": "",
+    "venue": "Proceedings of the 2nd International Workshop on Efficient Representation Learning for Multimodal Information Retrieval",
+    "doi": "10.1145/3840749.3841571",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 8,
+    "reasons": [
+      "strong phrase: multimodal retrieval",
+      "retrieval",
+      "multiple modalities"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "Recurrence Meets Transformers for Universal Multimodal Retrieval",
+    "paper_url": "https://doi.org/10.1109/tpami.2026.3729293",
+    "published": "2026-12",
+    "authors": [
+      "Davide Caffagni",
+      "Sara Sarto",
+      "Marcella Cornia",
+      "Lorenzo Baraldi",
+      "Rita Cucchiara"
+    ],
+    "abstract": "",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "doi": "10.1109/tpami.2026.3729293",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 8,
+    "reasons": [
+      "strong phrase: multimodal retrieval",
+      "retrieval",
+      "multiple modalities"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "The Illusion of Test-Time Reasoning in Multimodal Retrieval",
+    "paper_url": "https://arxiv.org/abs/2612.04601",
+    "published": "2026-12-02",
+    "authors": [
+      "Jianrui Zhang",
+      "Anirudh Sundara Rajan",
+      "Brandon Han",
+      "Soochahn Lee",
+      "Sukanta Ganguly",
+      "Yong Jae Lee"
+    ],
+    "abstract": "Reasoning embedders generate a chain of thought before producing a multimodal embedding, and report gains on benchmarks such as MMEB-V2 and RMIR at a large training and inference cost. We ask where these gains come from, and whether they are truly significant. Across five open reasoning embedders and all MMEB-V2 tasks, we compare each checkpoint with and without its own reasoning. The gains are small and concentrated in Video and Moment Retrieval, and a training-free mean-centering of the embeddings removes a large part of them: they are statistically significant for only three of the five models before centering and for two after. Centering helps most on video and on tasks outside the models' training data, where a shared offset in the embeddings favors frequent candidates over the correct ones. We find that removing the reasoning trace costs little, showing how models read their reasoning but do not strictly need it. Feeding the embedders short text in place of reasoning, on the other hand, consistently outperforms their own reasoning at a fraction of the inference cost. Our analysis shows why: the embedding token relies on the input rather than on the trace, and the trace matters mainly through the information it carries about the answer. The benefit seems to lie mostly in how these models are trained instead of their test-time reasoning traces.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2612.04601",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 8,
+    "reasons": [
+      "strong phrase: multimodal retrieval",
+      "retrieval",
+      "multiple modalities"
+    ],
+    "suggested_section": "Universal Multimodal Retrievers",
+    "status": "needs-review"
+  },
+  {
+    "title": "When Does Reusing Layers Help Multimodal Embeddings?",
+    "paper_url": "https://arxiv.org/abs/2611.19827",
+    "published": "2026-11-15",
+    "authors": [
+      "Zhizhang Hu",
+      "Yue Zhang"
+    ],
+    "abstract": "We ask whether a compact universal multimodal embedding models can produce better search embeddings by running the same layers again. Looped transformers add computation with nearly unchanged model size, making them an appealing alternative to a larger encoder. Their success in language-model reasoning and recent use for retrieval motivate the idea, but higher retrieval scores alone do not reveal what an extra pass contributes. We study eleven loop designs and training variants on three checkpoints of one vision-language architecture. Our protocol distinguishes whether a model uses its extra pass, whether its image states respond to the query, and whether those updates improve retrieval. We prove that an image placed before the query remains query-independent through repeated layers when information only travels forward. We then open a query-to-image path in three ways, including order-alternating recurrence, which places the query first on the next pass. Each path produces query-sensitive image states. For bidirectional attention and order alternation, freezing later visual updates does not lower accuracy. On all 78 datasets of the Massive Multimodal Embedding Benchmark version 2 (MMEB-V2), a standard added loop loses 0.46 points against its trained control; an intermediate generative stage changes the effect to +0.36. A model pretrained with recurrence gains +4.23 points over its own loop-removed control and benefits from query-conditioned image updates when answering visual questions or locating objects from text.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2611.19827",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 8,
+    "reasons": [
+      "strong phrase: multimodal embedding",
+      "retrieval",
+      "multiple modalities"
+    ],
+    "suggested_section": "Universal Multimodal Retrievers",
+    "status": "needs-review"
+  },
+  {
+    "title": "Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search",
+    "paper_url": "https://arxiv.org/abs/2611.40712",
+    "published": "2026-11-30",
+    "authors": [
+      "Zekai Wu",
+      "Rong-Hua Li",
+      "Junjie Yao",
+      "Qiangqiang Dai",
+      "Guoren Wang",
+      "Xiaowei Zhu",
+      "Kai Zeng"
+    ],
+    "abstract": "Recent advances in multimodal retrieval-augmented generation (RAG) have increased the demand for efficient out-of-distribution (OOD) vector search, in which query and base vectors follow different distributions. Mainstream graph-based indexes perform well for in-distribution (ID) queries but often require substantially more distance computations for OOD queries to achieve the same recall. Despite using historical queries to improve graph construction, existing OOD indexes still lead to inefficient search paths. In this paper, we propose Matrix, a graph-based index that calibrates construction distances by matching the second moments of distance differences induced by base vectors and OOD queries. We derive a unique symmetric positive definite solution and prove that paired transformations preserve the original distances between queries and base vectors. To efficiently reach scattered nearest neighbors, we learn a binary tree from historical OOD queries and their nearest neighbors to quickly select suitable entry vertices. Extensive experiments on four real-world OOD datasets show that, at matched Recall@100, Matrix achieves up to 2.97x the throughput of the fastest state-of-the-art OOD index and up to 43% fewer distance computations than the baseline with the lowest count, while maintaining a modest index cost. With only 1/40 as many historical queries, Matrix outperforms all evaluated baselines on LAION.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2611.40712",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 7,
+    "reasons": [
+      "strong phrase: multimodal retrieval-augmented",
+      "retrieval",
+      "multiple modalities",
+      "RAG"
+    ],
+    "suggested_section": "Foundations",
+    "status": "needs-review"
+  },
+  {
+    "title": "Multimodal Reasoning, Agentic Systems, and Embedding Models: A Survey of Recent Advances",
+    "paper_url": "https://doi.org/10.20944/preprints202611.0215.v1",
+    "published": "2026-11-03",
+    "authors": [
+      "Mohammed Ayalew Belay",
+      "Michael Endale",
+      "Amirshayan Haghipour"
+    ],
+    "abstract": "Multimodal models increasingly reason over what they perceive, act in digital and physical environments, and retrieve content across modalities. This survey reviews recent advances in the three families of models behind these abilities: multimodal reasoning models, which reach answers through chains of thought trained with reinforcement learning; multimodal agentic systems, which run such models in a loop of perception, reasoning and action with tools, graphical interfaces, robots and search engines; and multimodal embedding models, which map images, text, audio, video and documents into a shared space for retrieval and memory. We present them in one mathematical framework in which every model composes modality encoders, a connector and a foundation-model backbone ending in a generative or an embedding head. Within it we trace reasoning from attention-based visual question answering to group-relative policy optimization and ``thinking with images''; agents from tool-augmented programs to GUI, embodied and search agents trained with verifiable rewards; and embeddings from canonical correlation analysis and contrastive encoders (CLIP, SigLIP) to instruction-following universal embedders. More than 350 works are organized along five taxonomies, and we summarize benchmarks and reported results and close with open problems, including the perception bottleneck, faithful reasoning, agent safety, efficiency and evaluation.",
+    "venue": "",
+    "doi": "10.20944/preprints202611.0215.v1",
+    "arxiv_id": "",
+    "sources": [
+      "Crossref"
+    ],
+    "score": 7,
+    "reasons": [
+      "strong phrase: multimodal embedding",
+      "agent or planning",
+      "retrieval",
+      "multiple modalities"
+    ],
+    "suggested_section": "Surveys and Roadmaps",
+    "status": "needs-review"
+  },
+  {
+    "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
+    "paper_url": "https://arxiv.org/abs/2612.02850",
+    "published": "2026-12-01",
+    "authors": [
+      "Yauhen Babakhin",
+      "Jiarui Cai",
+      "Ronay Ak",
+      "Gabriel Moreira",
+      "Vinay Raman",
+      "Oliver Holworthy",
+      "Radek Osmulski",
+      "Bo Liu",
+      "Even Oldridge"
+    ],
+    "abstract": "We present Nemotron 3 Embed and Nemotron 3.5 Embed and Rerank, a family of open-weight retrieval models spanning multilingual text retrieval, visual document retrieval, and reranking. The family provides embedding and reranking models at 8B and 1B scales. Nemotron 3 Embed establishes multilingual text representations through backbone adaptation and retrieval training. Nemotron 3.5 Embed extends these models to document images while preserving their text embeddings, allowing existing text indexes to be reused. Retrieval-aware pruning and knowledge distillation produce compact models that retain strong retrieval quality while reducing model size and inference cost. Nemotron 3.5 Rerank complements the embedding models with pointwise relevance scoring over text, image, and the combined modalities. We document the architectures, training data, and training procedures, and evaluate retrieval quality and serving efficiency across the family. The family achieves state-of-the-art results on RTEB, on ViDoRe v3 among single-vector retrieval models, and on the ViDoRe v3.1 reranking evaluation (leaderboard standing as of 11-30-2026). Experiments further show that adding reranking improves retrieval accuracy while reducing agent inference token usage. We release the model weights under licenses permitting commercial use, together with recipes for domain adaptation.",
+    "venue": "",
+    "doi": "",
+    "arxiv_id": "2612.02850",
+    "sources": [
+      "arXiv"
+    ],
+    "score": 7,
+    "reasons": [
+      "strong phrase: visual document retrieval",
+      "agent or planning",
+      "retrieval",
+      "multiple modalities"
+    ],
+    "suggested_section": "Visual Document Retrieval and RAG",
+    "status": "needs-review"
+  }
+]
